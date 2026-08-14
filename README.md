@@ -1,4 +1,21 @@
-# CRMForge AI
+<div align="center">
+
+# CRMFORGE AI
+
+### Intelligent Sales CRM & Pipeline Automation
+
+**Lead intelligence. Deal visibility. Explainable scoring. AI-assisted outreach.**
+
+[![Portfolio](https://img.shields.io/badge/portfolio-DesignHubMK-0A66C2?style=flat-square)](https://www.designhubmk.com)
+![Focus](https://img.shields.io/badge/focus-Sales%20CRM-2E8B57?style=flat-square)
+![Architecture](https://img.shields.io/badge/architecture-Full--Stack%20SaaS-5B4B8A?style=flat-square)
+![Status](https://img.shields.io/badge/status-Active%20Development-0A66C2?style=flat-square)
+
+**Turn pipeline data into clearer sales action.**
+
+</div>
+
+---
 
 [![CI](https://github.com/fullstackwithai/crmforge-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/fullstackwithai/crmforge-ai/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
@@ -90,10 +107,32 @@ pytest -q
 
 The suite covers service health, dashboard aggregation, lead creation and scoring, and AI-assisted email drafting.
 
-## Portfolio ownership
-
-Designed and implemented by **Arsim Shefkiu**  
-AI Software Engineer | Full-Stack Developer | SaaS & Automation  
-**DesignHubMK:** [www.designhubmk.com](https://www.designhubmk.com)
-
 See [Project Explanation](docs/PROJECT_EXPLANATION.md) and [Security Policy](SECURITY.md).
+
+---
+
+## Author
+
+**Arsim Shefkiu**  
+**AI Software Engineer · Full-Stack Developer · SaaS & Automation**
+
+Founder of **DesignHubMK**, building AI-powered software, automation systems, and full-stack digital products.
+
+[![DesignHubMK](https://img.shields.io/badge/DesignHubMK-Website-555555?logo=googlechrome&logoColor=white)](https://www.designhubmk.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40designhub__mk-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/designhub_mk/)
+[![GitHub](https://img.shields.io/badge/GitHub-fullstackwithai-181717?logo=github&logoColor=white)](https://github.com/fullstackwithai)
+
+**Website:** https://www.designhubmk.com  
+**Instagram:** @designhub_mk
+
+---
+
+<div align="center">
+
+## CRMForge AI
+
+**Turn pipeline data into clearer sales action.**
+
+Built by **Arsim Shefkiu · DesignHubMK**
+
+</div>
